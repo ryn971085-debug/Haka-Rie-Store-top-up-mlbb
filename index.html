@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haka Rie Store - Mobile Legends Top Up</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0f172a;
+        }
+        .mlbb-gradient {
+            background: linear-gradient(to right, #0ea5e9, #1e40af);
+        }
+        .game-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(14, 165, 233, 0.3);
+        }
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(14, 165, 233, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(14, 165, 233, 0); }
+        }
+    </style>
+</head>
+<body class="text-gray-100">
+    <!-- Navigation -->
+    <nav class="mlbb-gradient py-4 px-6 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f77f9248-66df-4c6b-a341-e6cb7f0c2690.png" alt="Haka Rie Store logo - minimalist shield shape with HR initials in white against blue background" class="rounded-full">
+                <span class="text-xl font-bold">Haka Rie Store</span>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#" class="hover:text-gray-300">Home</a>
+                <a href="#" class="hover:text-gray-300">Products</a>
+                <a href="#" class="hover:text-gray-300">How To Order</a>
+                <a href="#" class="hover:text-gray-300">Contact</a>
+            </div>
+            <button class="md:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/69d8c3de-9ed5-4414-a8c4-23729c42d51d.png" 
+             alt="Dramatic MLBB hero banner featuring multiple heroes in battle poses with glowing effects" 
+             class="w-full h-auto">
+        <div class="absolute inset-0 flex items-center justify-center bg-black bg-opacity-50">
+            <div class="text-center px-4">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">Fast & Secure MLBB Diamonds</h1>
+                <p class="text-xl mb-8 max-w-2xl mx-auto">Instant delivery | Best prices | Trusted by 10,000+ players</p>
+                <button class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full text-lg transition-all transform hover:scale-105 pulse-animation">
+                    Top Up Now
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diamond Packages -->
+    <section class="py-16 px-4">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">Diamond Packages</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Package 1 -->
+                <div class="bg-slate-800 rounded-xl p-6 shadow-lg game-card transition-all">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold">86 Diamonds</h3>
+                        <p class="text-blue-400 mt-2">Best for new players</p>
+                    </div>
+                    <div class="flex justify-center mb-6">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d7b6215d-f5d0-49ac-af3c-323db04f1403.png" 
+                             alt="MLBB Diamond bundle icon with 86 diamonds floating inside a circular container"
+                             class="w-24 h-24">
+                    </div>
+                    <div class="text-center mb-6">
+                        <p class="text-xl font-bold">Rp 20.000</p>
+                        <p class="text-sm text-gray-400 mt-1">~$1.35</p>
+                    </div>
+                    <button onclick="window.location.href='https://t.me/Makahreach'" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg transition">
+                        Buy Now
+                    </button>
+                </div>
+
+                <!-- Package 2 -->
+                <div class="bg-slate-800 rounded-xl p-6 shadow-lg game-card transition-all">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold">172 Diamonds</h3>
+                        <p class="text-blue-400 mt-2">Popular choice</p>
+                    </div>
+                    <div class="flex justify-center mb-6">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/16d7fb4c-b098-4f37-ab66-03a7e1d0e0f5.png" 
+                             alt="MLBB Diamond bundle icon with 172 diamonds sparkling inside a star-shaped container"
+                             class="w-24 h-24">
+                    </div>
+                    <div class="text-center mb-6">
+                        <p class="text-xl font-bold">Rp 40.000</p>
+                        <p class="text-sm text-gray-400 mt-1">~$2.68</p>
+                    </div>
+                    <button onclick="window.location.href='https://t.me/Makahreach'" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg transition">
+                        Buy Now
+                    </button>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="bg-slate-800 rounded-xl p-6 shadow-lg game-card transition-all relative">
+                    <span class="absolute top-0 right-0 bg-yellow-500 text-black px-2 py-1 text-xs font-bold rounded-bl-lg">
+                        BEST VALUE
+                    </span>
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold">344 Diamonds</h3>
+                        <p class="text-blue-400 mt-2">Most popular</p>
+                    </div>
+                    <div class="flex justify-center mb-6">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/68ccf95f-4a60-4bda-9894-ba6930fb85d4.png" 
+                             alt="MLBB Diamond bundle icon with 344 diamonds shining inside a premium hexagon container"
+                             class="w-24 h-24">
+                    </div>
+                    <div class="text-center mb-6">
+                        <p class="text-xl font-bold">Rp 79.000</p>
+                        <p class="text-sm text-gray-400 mt-1">~$5.30</p>
+                    </div>
+                    <button onclick="window.location.href='https://t.me/Makahreach'" class="w-full bg-yellow-500 hover:bg-yellow-600 text-black py-2 px-4 rounded-lg transition font-bold">
+                        Buy Now
+                    </button>
+                </div>
+
+                <!-- Package 4 -->
+                <div class="bg-slate-800 rounded-xl p-6 shadow-lg game-card transition-all">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold">566 Diamonds</h3>
+                        <p class="text-blue-400 mt-2">For serious players</p>
+                    </div>
+                    <div class="flex justify-center mb-6">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f605305e-9b24-4c66-8d55-fa41cee7e511.png" 
+                             alt="MLBB Diamond bundle icon with 566 diamonds glowing inside a premium treasure chest"
+                             class="w-24 h-24">
+                    </div>
+                    <div class="text-center mb-6">
+                        <p class="text-xl font-bold">Rp 129.000</p>
+                        <p class="text-sm text-gray-400 mt-1">~$8.63</p>
+                    </div>
+                    <button class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg transition">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 px-4 bg-slate-900">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">Why Choose Haka Rie Store?</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="text-center p-6">
+                    <div class="w-20 h-20 mx-auto mb-4 bg-blue-600 rounded-full flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Instant Delivery</h3>
+                    <p class="text-gray-400">Diamonds delivered to your account within 1 minute after payment confirmed.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="text-center p-6">
+                    <div class="w-20 h-20 mx-auto mb-4 bg-blue-600 rounded-full flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Best Prices</h3>
+                    <p class="text-gray-400">We offer the most competitive prices with regular promotions and discounts.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="text-center p-6">
+                    <div class="w-20 h-20 mx-auto mb-4 bg-blue-600 rounded-full flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">100% Secure</h3>
+                    <p class="text-gray-400">Secure payment processing with SSL encryption. Your account is safe with us.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-16 px-4">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">How To Order</h2>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="flex flex-col md:flex-row items-center mb-8">
+                    <div class="md:w-1/4 text-center md:text-right mb-4 md:mb-0">
+                        <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto md:ml-auto md:mr-6 text-2xl font-bold">1</div>
+                    </div>
+                    <div class="md:w-3/4">
+                        <h3 class="text-xl font-bold mb-2">Select Diamond Package</h3>
+                        <p class="text-gray-400">Choose the amount of diamonds you want to purchase from our affordable packages.</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row items-center mb-8">
+                    <div class="md:w-1/4 text-center md:text-right mb-4 md:mb-0">
+                        <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto md:ml-auto md:mr-6 text-2xl font-bold">2</div>
+                    </div>
+                    <div class="md:w-3/4">
+                        <h3 class="text-xl font-bold mb-2">Enter Game Details</h3>
+                        <p class="text-gray-400">Provide your Mobile Legends Player ID and Server ID (found in your profile).</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/4 text-center md:text-right mb-4 md:mb-0">
+                        <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto md:ml-auto md:mr-6 text-2xl font-bold">3</div>
+                    </div>
+                    <div class="md:w-3/4">
+                        <h3 class="text-xl font-bold mb-2">Complete Payment</h3>
+                        <p class="text-gray-400">Choose your payment method and complete the transaction.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 px-4 bg-slate-900">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">What Players Say</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-slate-800 rounded-xl p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/00d7bf33-4d17-48f2-b68b-78a123c170b0.png" 
+                             alt="User profile picture - young male gamer with headset and excited expression"
+                             class="rounded-full">
+                        <div class="ml-4">
+                            <h4 class="font-bold">Aldo Saputra</h4>
+                            <div class="flex text-yellow-400">
+                                ★★★★★
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">"Got my diamonds instantly after payment! I'll definitely come back for my next top up."</p>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-slate-800 rounded-xl p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ecdd5a55-52b2-4132-b352-5dc03f135823.png" 
+                             alt="User profile picture - female gamer smiling with gaming peripherals visible"
+                             class="rounded-full">
+                        <div class="ml-4">
+                            <h4 class="font-bold">Riri Susanti</h4>
+                            <div class="flex text-yellow-400">
+                                ★★★★★
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">"Cheaper than buying directly from the game and so easy to use. Best MLBB store!"</p>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-slate-800 rounded-xl p-6">
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8f7cbf8c-c09f-42fc-b7e5-c41219e16e46.png" 
+                             alt="User profile picture - experienced gamer with serious expression and professional equipment"
+                             class="rounded-full">
+                        <div class="ml-4">
+                            <h4 class="font-bold">Deri Firmansyah</h4>
+                            <div class="flex text-yellow-400">
+                                ★★★★☆
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">"Fast delivery as promised. Would give 5 stars if they offered more payment options."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-16 px-4">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-3xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+            
+            <div class="space-y-4">
+                <!-- FAQ 1 -->
+                <div class="border-b border-slate-700 pb-4">
+                    <button class="flex justify-between items-center w-full text-left">
+                        <h3 class="text-lg font-medium">How long does delivery take?</h3>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transform transition-transform" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                        </svg>
+                    </button>
+                    <div class="mt-2 text-gray-400 hidden">
+                        <p>Diamonds are typically delivered within 1 minute after successful payment confirmation. In rare cases during peak hours, it may take up to 5 minutes.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="border-b border-slate-700 pb-4">
+                    <button class="flex justify-between items-center w-full text-left">
+                        <h3 class="text-lg font-medium">What payment methods do you accept?</h3>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transform transition-transform" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                        </svg>
+                    </button>
+                    <div class="mt-2 text-gray-400 hidden">
+                        <p>We accept various payment methods including bank transfer, e-wallets (OVO, DANA, Gopay, etc.), convenience store payments, and in some regions, credit cards.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="border-b border-slate-700 pb-4">
+                    <button class="flex justify-between items-center w-full text-left">
+                        <h3 class="text-lg font-medium">Is my account information safe?</h3>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transform transition-transform" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                        </svg>
+                    </button>
+                    <div class="mt-2 text-gray-400 hidden">
